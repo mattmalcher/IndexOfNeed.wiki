@@ -1,3 +1,3 @@
-* [Local Health](https://github.com/mattmalcher/IndexOfNeed/wiki/Local-Health)
-* [Nomisweb](https://github.com/mattmalcher/IndexOfNeed/wiki/Nomisweb)
-* [StatXplore](https://github.com/mattmalcher/IndexOfNeed/wiki/StatXplore)
+* [Local Health](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source:-Local-Health)
+* [Nomisweb](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source:-Nomisweb)
+* [StatXplore](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source:-StatXplore)
