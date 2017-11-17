@@ -27,7 +27,7 @@ Nomisweb contains detailed and up-to-date UK Labour Market statistics.
 ## Scripts
 <!--- R or Python scripts for pulling tidy data from the data source -->
 ### R
-[]
+[R SDMX tool](https://github.com/opensdmx/rsdmx/wiki)
 ### Python
 [Panda's based extraction tool](https://blog.ouseful.info/2015/03/09/sketching-out-a-python-pandas-remote-data-access-wrapper-for-the-nomis-api/)
 
