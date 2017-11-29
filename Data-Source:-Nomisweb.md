@@ -16,27 +16,33 @@ Nomisweb makes data available via its API and web interface in the following for
 
 ## Available Variables
 
-As per the [list on Nomisweb](https://www.nomisweb.co.uk/query/select/getdatasetbytheme.asp?opt=3&theme=&subgrp=) the following Groups of data are available:
+As per the [list on Nomisweb](https://www.nomisweb.co.uk/query/select/getdatasetbytheme.asp?opt=3&theme=&subgrp=) the following Groups of data are available. (The contenttype can be used with the API to get a list of all datasets within each of the groups):
 
-* Annual Civil Service Employment Survey
-* Annual Population Survey/Labour Force Survey
-* Annual Survey of Hours and Earnings
-* Business Register and Employment Survey
-* Census 1981
-* Census 1991
-* Census 2001
-* Census 2011
-* Claimant count
-* DWP Benefits
-* Jobcentre Plus Vacancies
-* Jobs density
-* Jobseekers Allowance
-* Life events
-* Population Estimates/Projections
-* Regional Accounts
-* UK Business Counts
-* VAT Registrations & Stocks
-* Workforce Jobs
+
+|    Group     |            'contenttype'       |
+|-----------------------------------------------|
+|   Annual Civil Service Employment Survey      |acses
+|  Annual Population Survey/Labour Force Survey |aps
+|  Annual Survey of Hours and Earnings          |ashe
+|  Business Register and Employment Survey      |bres
+|  Census 1981                                  |census
+|  Census 1991                                  |census
+|  Census 2001                                  |census
+|  Census 2011                                  |census
+|  Claimant count                               |cc
+|  DWP Benefits                                 |dwp
+|  Jobcentre Plus Vacancies                     |vacs
+|  Jobs density                                 |jd
+|  Jobseekers Allowance                         |jsa
+|  Life events                                  |life
+|  Population Estimates/Projections             |pest
+|  Regional Accounts                            |ra
+|  UK Business Counts                           |ukbc
+|  VAT Registrations & Stocks                   |vat
+|  Workforce Jobs (wfj)                         |wfj
+
+
+
 
 Under these headings there are approximately 1200 datasets. You can see a HTML table of all datasets [here](https://www.nomisweb.co.uk/api/v01/dataset/def.htm).
 
@@ -58,7 +64,7 @@ however many datasets are for a smaller region only (England, Wales etc.)
 
 
 ## Time Series
-Different datasets are available for different time periods. The API exposes some clever ways to get the latest version or latest - n version of any dataset. This repo will focus on methods for obtaining just the latest data.
+Different datasets are available for different time periods. The API exposes some clever ways to get the `latest` version or `latest - n` version of any dataset. This repo will focus on methods for obtaining just the latest data.
 
 # Licence Information
 <!--- Any information about restrictions which apply to the dataset -->
