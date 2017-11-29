@@ -19,27 +19,27 @@ Nomisweb makes data available via its API and web interface in the following for
 As per the [list on Nomisweb](https://www.nomisweb.co.uk/query/select/getdatasetbytheme.asp?opt=3&theme=&subgrp=) the following Groups of data are available. (The contenttype can be used with the API to get a list of all datasets within each of the groups):
 
 
-|    Group     |            'contenttype'       |
-|-----------------------------------------------|
-|   Annual Civil Service Employment Survey      |acses
-|  Annual Population Survey/Labour Force Survey |aps
-|  Annual Survey of Hours and Earnings          |ashe
-|  Business Register and Employment Survey      |bres
-|  Census 1981                                  |census
-|  Census 1991                                  |census
-|  Census 2001                                  |census
-|  Census 2011                                  |census
-|  Claimant count                               |cc
-|  DWP Benefits                                 |dwp
-|  Jobcentre Plus Vacancies                     |vacs
-|  Jobs density                                 |jd
-|  Jobseekers Allowance                         |jsa
-|  Life events                                  |life
-|  Population Estimates/Projections             |pest
-|  Regional Accounts                            |ra
-|  UK Business Counts                           |ukbc
-|  VAT Registrations & Stocks                   |vat
-|  Workforce Jobs (wfj)                         |wfj
+|    Group                                      |    'contenttype' |
+|-----------------------------------------------|--|
+|   Annual Civil Service Employment Survey      |acses|
+|  Annual Population Survey/Labour Force Survey |aps|
+|  Annual Survey of Hours and Earnings          |ashe|
+|  Business Register and Employment Survey      |bres|
+|  Census 1981                                  |census|
+|  Census 1991                                  |census|
+|  Census 2001                                  |census|
+|  Census 2011                                  |census|
+|  Claimant count                               |cc|
+|  DWP Benefits                                 |dwp|
+|  Jobcentre Plus Vacancies                     |vacs|
+|  Jobs density                                 |jd|
+|  Jobseekers Allowance                         |jsa|
+|  Life events                                  |life|
+|  Population Estimates/Projections             |pest|
+|  Regional Accounts                            |ra|
+|  UK Business Counts                           |ukbc|
+|  VAT Registrations & Stocks                   |vat|
+|  Workforce Jobs (wfj)                         |wfj|
 
 
 
