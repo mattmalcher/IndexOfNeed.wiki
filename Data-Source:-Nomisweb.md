@@ -21,7 +21,7 @@ As per the [list on Nomisweb](https://www.nomisweb.co.uk/query/select/getdataset
 
 |    Group                                      |    'contenttype' |
 |-----------------------------------------------|--|
-|   Annual Civil Service Employment Survey      |acses|
+|  Annual Civil Service Employment Survey       |acses|
 |  Annual Population Survey/Labour Force Survey |aps|
 |  Annual Survey of Hours and Earnings          |ashe|
 |  Business Register and Employment Survey      |bres|
@@ -42,12 +42,11 @@ As per the [list on Nomisweb](https://www.nomisweb.co.uk/query/select/getdataset
 |  Workforce Jobs (wfj)                         |wfj|
 
 
-
-
 Under these headings there are approximately 1200 datasets. You can see a HTML table of all datasets [here](https://www.nomisweb.co.uk/api/v01/dataset/def.htm).
 
 ## Relevant Variables
 The following datasets have been identified as relevent to NGO's operating in the UK
+
 
 ## Geographic Granularity
 Nomisweb makes a range of geographies available. For this repo we have chosen to focus on Local Authority level statistics. This is available on nomisweb and is referred to by the API as:
@@ -59,8 +58,6 @@ Where possible, data will be collected for the UK:
 `2092957697 United Kingdom`
 
 however many datasets are for a smaller region only (England, Wales etc.)
-
-
 
 
 ## Time Series
@@ -84,4 +81,6 @@ Different datasets are available for different time periods. The API exposes som
 In this repository there are a number of scripts used for downloading and updating datasets from Nomisweb they can be found
 [here](https://github.com/mattmalcher/IndexOfNeed/tree/master/Datasets/Nomisweb/Scripts/R) . These tools are build using the following [R SDMX tool](https://github.com/opensdmx/rsdmx/wiki).
 ### Python
-[Panda's based extraction tool](https://blog.ouseful.info/2015/03/09/sketching-out-a-python-pandas-remote-data-access-wrapper-for-the-nomis-api/)
+* [Panda's based extraction tool](https://blog.ouseful.info/2015/03/09/sketching-out-a-python-pandas-remote-data-access-wrapper-for-the-nomis-api/)
+
+* [Demo of a Python Wrapper](https://gist.github.com/psychemedia/b1fadd04af01ccd6a3a1)
