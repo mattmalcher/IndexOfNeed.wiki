@@ -48,7 +48,7 @@ Under these headings there are approximately 1200 datasets. You can see a HTML t
 The following datasets have been identified as relevent to NGO's operating in the UK
 
 
-## Geographic Granularity
+## Geographies
 Nomisweb makes a range of geographies available. For this repo we have chosen to focus on Local Authority level statistics. This is available on nomisweb and is referred to by the API as:
 
 `TYPE464  - local authorities: district / unitary (prior to April 2015)`
