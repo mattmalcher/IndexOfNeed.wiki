@@ -2,8 +2,8 @@
 <http://www.localhealth.org.uk/>
 
 # About
-A resource provided by Public Health England
-Flash websi
+A resource provided by Public Health England with a wealth of information on several themes of public health.
+
 
 # Available Data
 ## Variables
@@ -16,9 +16,17 @@ Flash websi
 |  T4 - Life Expectancy & Causes of Death | Life expectancy at birth for males,females.<br>*Healthy life expectancy for males,females. 2009-2013 (years)<br>*Disability free life expectancy for males. 2009-2013 (years)<br>*Disability free life expectancy for females. 2009-2013 (years)<br>Deaths from all causes. all ages,under 65 years, under 75 years (SMR)<br>Deaths from all cancer. all ages,under 65 years, under 75 years (SMR)<br>Deaths from circulatory disease. all ages, under 75 years  (SMR)<br>Deaths from coronary heart disease. all ages, under 75 years  (SMR)<br>Deaths from stroke. all ages (SMR)<br>Deaths from respiratory diseases. all ages (SMR)  |
 
 ## Geographies
-LocalHealth covers England only and is available at LSOA granularity.
+LocalHealth covers England only and is available at MSOA granularity.
+Note that the files downloaded contain multiple categories in the area code column including:
 
-## Time Series
+* MSOA - E02
+* Local Authority
+  - Unitary Authorities E06
+  - Non Metropolitan Districts E07
+  - Metropolitan Boroughs E08
+  - London Boroughs E09
+
+See further: <https://en.wikipedia.org/wiki/ONS_coding_system>
 
 # Licence Information
 <!--- Any information about restrictions which apply to the dataset -->
@@ -38,11 +46,10 @@ On this page the following are perhaps most interesting:
 * Theme3 2017.xlsx
 * Theme4 2017.xlsx
 
-The files on this page are updated regularly
+The files on this page are updated regularly.
 
 ## Scripts
 <!--- R or Python scripts for pulling tidy data from the data source -->
 An R script which downloads the LocalHealth data and converts it from tall to wide format can be found [here](https://github.com/mattmalcher/IndexOfNeed/blob/master/Datasets/LocalHealth/Scripts/Tall2Wide.Rmd)
 
-# Data Processing
-## Scripts
+This wide csv can be joined to many shapefiles because 'area codes' contains mutiple categories of ONS areas. Tested successfully with MSOA & Local Authorities.
