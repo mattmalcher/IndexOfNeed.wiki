@@ -1,0 +1,23 @@
+Please note that this project and repository is not affiliated with the British Red Cross or any other Organisation.
+
+# Case Study: British Red Cross Support at Home Services
+
+The British Red Cross offer a (range of services)[http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living] aimed at assisting people in living independently.
+
+Within this they offer (support at home)[http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living/Support-at-home] services.
+
+This service is offered by volunteers to help of settling back into a normal routine. Enabling people to regain their confidence and independence.
+
+The service includes:
+
+*   rebuilding confidence
+*   collecting prescriptions
+*   offering companionship
+*   assistance with shopping.
+
+# Relevant datasets
+Within the datasources we have identified there are the following potentially useful datasets which could be used to target Support at Home services:
+
+|Data Source    |Dataset       | Notes   |
+|---------------|--------------|---------|
+|   |   |   |
