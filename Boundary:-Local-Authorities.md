@@ -1,6 +1,3 @@
-# Introduction
-
-
 # Local Authority Districts (LAD's)
 
 The initial iterations of this repository will focus on Local Authority Areas.

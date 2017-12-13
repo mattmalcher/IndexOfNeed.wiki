@@ -27,4 +27,4 @@ One way of helping this project stay on track to meeting its goal of assembling 
 
 * [BRC - Support at Home Services ](https://github.com/mattmalcher/IndexOfNeed/wiki/Case-Study:-BRC-Support-at-Home-Services)
 
-Please note that this project is not affiliated in any way with any NGO or organisation.
+**Please note that this project is not affiliated in any way with any NGO or organisation.**
