@@ -2,9 +2,12 @@ Please note that this project and repository is **not** affiliated with the Brit
 
 # Case Study: British Red Cross Support at Home Services
 
-The British Red Cross offer a (range of services)[http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living] aimed at assisting people in living independently.
+The British Red Cross offer a [range of services](http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living)
 
-Within this they offer (support at home)[http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living/Support-at-home] services.
+
+aimed at assisting people in living independently.
+
+Within this they offer [support at home](http://www.redcross.org.uk/What-we-do/Health-and-social-care/Independent-living/Support-at-home) services.
 
 This service is offered by volunteers to help of settling back into a normal routine. Enabling people to regain their confidence and independence.
 
