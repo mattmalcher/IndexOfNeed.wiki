@@ -19,6 +19,9 @@ The service includes:
 # Relevant datasets
 Within the datasources we have identified there are the following potentially useful datasets which could be used to target Support at Home services:
 
-|Data Source    |Dataset       | Notes   |
-|---------------|--------------|---------|
-|   |   |   |
+* [Rural-urban classifications](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-%E2%80%90-Rural-Urban-Classification)
+* Journey times to key services
+* The 'access to services' indicators in the [Indices of Multiple Deprivation](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-%E2%80%90-Indices-of-Multiple-Deprivation)
+
+# Analysis
+See code in the [Case studies/BRC Land Rover/](https://github.com/mattmalcher/IndexOfNeed/tree/master/Case%20studies/BRC%20Land%20Rover) folder of the repo.
