@@ -1,4 +1,4 @@
-Please note that this project and repository is **not** affiliated with the British Red Cross or any other Organisation.
+Please note that this project and repository is **not** affiliated with the British Red Cross or any other organisation.
 
 # Case Study: British Red Cross Support at Home Services
 
