@@ -1,5 +1,4 @@
-# Indices of Multiple Deprivation (IMD)
-The Index of Multiple Deprivation for each country in the UK is comprised of a series of underlying indicators of deprivation in the following domains:
+The Index of Multiple Deprivation (IMD) for each country in the UK is comprised of a series of underlying indicators of deprivation in the following domains:
 
 - Income (All)
 - Employment (All)
