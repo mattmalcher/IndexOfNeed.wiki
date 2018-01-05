@@ -15,4 +15,4 @@ The classifications for England, Wales and Scotland are also part of the [Nation
 - Northern Ireland: Small Areas
 
 # Scripts
-At the moment, the R script simply opens the relevant data files. In the [British Red Cross case study](https://github.com/mattmalcher/IndexOfNeed/wiki/Case-Study-%E2%80%90-BRC-Support-at-Home-Services), we combined the rural-urban classifications in the National Statistics Postcode Lookup (encompassing England, Wales and Scotland) with the Northern Ireland small areas classifcation data
+At the moment, the R script simply opens the relevant data files. In the [British Red Cross case study](https://github.com/mattmalcher/IndexOfNeed/wiki/Case-Study-%E2%80%90-BRC-Support-at-Home-Services), we combined the rural-urban classifications in the National Statistics Postcode Lookup (encompassing England, Wales and Scotland) with the Northern Ireland small areas classification data.
