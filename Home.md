@@ -6,7 +6,6 @@ The repository will contain several categories of information:
 * Associated Open Datasets
 * Case Studies
 
-
 # Boundaries
 The UK can be cut up in many different ways.
 For simplicity the initial iterations of this repository will focus on curating data by Local Authority Areas only.
@@ -18,6 +17,7 @@ Multiple Datasets have been identified as good potential sources of information 
 This project has (so far) looked at:
 
 * [Indices of Multiple Deprivation](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-%E2%80%90-Indices-of-Multiple-Deprivation)
+* [Journey Times to Key Services](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-%E2%80%90-Journey-Times-to-Key-Services)
 * [Local Health](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-‐-Local-Health)
 * [Nomisweb](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-‐-Nomisweb)
 * [StatXplore](https://github.com/mattmalcher/IndexOfNeed/wiki/Data-Source-‐-StatXplore)
