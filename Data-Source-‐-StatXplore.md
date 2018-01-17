@@ -22,8 +22,8 @@ The *get_stat_xplore_data* script gets the following datasets from the Stat-Xplo
 * Carers Allowance by local authority, quarter and gender
 * Personal Inepedence Payments by local authority, month and disability type
 
-# Environment
-The *stat_xplore_scraper* library and *get_stat_xplore_data* script were written and tested using <b>Python 3.5.2</b> and the following modules:
+# Requirements
+The *stat_xplore_scraper* libraries and *get_stat_xplore_data* script were written and tested using <b>Python 3.5.2</b> and the following modules:
 * json (version 2.0.9)
 * requests (version 2.18.4)
 * pandas (version 0.18.1)
