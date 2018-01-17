@@ -13,9 +13,9 @@ To make use of the Stat-Xplore platform and API new users must create a login. U
 # Scripts and Libraries
 This repository uses Python libraries to interact with the Stat-Xplore Open Data API.
 
-The [get_stat_xplore_data](https://github.com/mattmalcher/IndexOfNeed/tree/master/Datasets/StatXplore/Scripts/Python/get_stat_xplore_data.py) script makes use of the [stat_xplore_scraper](https://github.com/obisargoni/stat_xplore_scraper) project, calling functions available in the libraries to identify and download Department for Work and Pensions data.
+The [get_stat_xplore_data](https://github.com/mattmalcher/IndexOfNeed/tree/master/Datasets/StatXplore/Scripts/Python/get_stat_xplore_data.py) script makes use of the [stat_xplore_scraper](https://github.com/obisargoni/stat_xplore_scraper) project, calling functions available in these libraries to identify and download Department for Work and Pensions data.
 
-The get_stat_xplore_data script is available as both a raw Python file and as a Jupyter Notebook.
+The *get_stat_xplore_data* script is available as both a raw Python file and as a Jupyter Notebook.
 
 # Data
 The *get_stat_xplore_data* script gets the following datasets from the Stat-Xplore API
