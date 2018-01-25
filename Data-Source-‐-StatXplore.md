@@ -21,6 +21,8 @@ The [get_attendence_allowance_data](https://github.com/mattmalcher/IndexOfNeed/b
 The *get_stat_xplore_data* script gets the following datasets from the Stat-Xplore API
 * Carers Allowance by local authority, quarter and gender
 * Personal Inepedence Payments by local authority, month and disability type
+* Numbers claiming Attendance Allowance by primary condidtion, date and geography
+* Numbers of national insurance registrations
 
 # Requirements
 The *stat_xplore_scraper* libraries and *get_stat_xplore_data* script were written and tested using <b>Python 3.5.2</b> and the following modules:
