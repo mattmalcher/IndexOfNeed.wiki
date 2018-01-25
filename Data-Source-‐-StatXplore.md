@@ -4,7 +4,7 @@ https://github.com/obisargoni/stat_xplore_scraper
 # About
 The Deparment for Work and Pensions (DWP) publishes data via the [Stat-Xplore platform](https://stat-xplore.dwp.gov.uk/webapi/jsf/login.xhtml).
 
-Stat-Xplore contains regularly updated datasets cover a wide variety of benefits, often covering the whole of the UK.
+Stat-Xplore contains regularly updated datasets covering many numbers of people accessing the benefit system, often covering the whole of the UK with fine granularity.
 
 The Stat-Xplore Open Data API allow users to request specific datasets. The API is a <b>JSON REST API</b>.
 
