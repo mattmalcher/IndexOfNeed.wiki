@@ -15,6 +15,7 @@ This repository uses Python libraries to interact with the Stat-Xplore Open Data
 
 The [get_stat_xplore_data](https://github.com/mattmalcher/IndexOfNeed/tree/master/Datasets/StatXplore/Scripts/Python/get_stat_xplore_data.py) script makes use of the [stat_xplore_scraper](https://github.com/obisargoni/stat_xplore_scraper) project, calling functions available in these libraries to identify and download Department for Work and Pensions data.
 
+## Example
 The [get_attendence_allowance_data](https://github.com/mattmalcher/IndexOfNeed/blob/master/Datasets/StatXplore/Scripts/Python/get_attendence_allowance_data.ipynb) Jupyter Notebook provides a step by step guide to identifying and requesting data from the Stat-Xplore API using the *stat_xplore_scraper* libraries.
 
 # Data
