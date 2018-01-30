@@ -1,1 +1,0 @@
-Instructions for how to join one of the dataset csv's in this repository to one of the shapefiles in QGIS.
