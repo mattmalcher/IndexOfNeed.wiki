@@ -29,5 +29,6 @@ The *get_stat_xplore_data* script gets the following datasets from the Stat-Xplo
 The *stat_xplore_scraper* libraries and *get_stat_xplore_data* script were written and tested using <b>Python 3.5.2</b> and the following modules:
 * json (version 2.0.9)
 * requests (version 2.18.4)
+* numpy 1.13.0
 * pandas (version 0.18.1)
 * os
