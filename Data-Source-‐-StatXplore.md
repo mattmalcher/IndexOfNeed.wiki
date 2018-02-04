@@ -10,6 +10,8 @@ The Stat-Xplore Open Data API allow users to request specific datasets. The API 
 
 To make use of the Stat-Xplore platform and API new users must create a login. Users are then able to get API keys, which are required when requesting data via the Open Data API.
 
+<b>Please remember that if you encounter any problems accessing data via these scripts the same data can be accessed by anyone via the Stat-Xplore website</b>
+
 # Scripts and Libraries
 This repository uses Python libraries to interact with the Stat-Xplore Open Data API. A sort of API for the API.
 
@@ -22,7 +24,6 @@ The [get_attendence_allowance_data](https://github.com/mattmalcher/IndexOfNeed/b
 The *get_stat_xplore_data* script gets the following datasets from the Stat-Xplore API
 * Carers Allowance by local authority, quarter and gender
 * Personal Inepedence Payments by local authority, month and disability type
-* Numbers claiming Attendance Allowance by primary condidtion, date and geography
 * Numbers of national insurance registrations quarter local authority of residence and broad nationality
 
 # Requirements
